@@ -8,7 +8,7 @@ components, such as the bootloader (e.g. [U-Boot][2]) or kernels (e.g.
 
 # Resources
 
-- Library Reference
+- [[File System Reference|File-System-Reference]]: understand how to use the library and what `mktcb` does with the file system.
 - Configuration Reference
 
 
