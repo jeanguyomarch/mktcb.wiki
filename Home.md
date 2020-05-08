@@ -8,7 +8,7 @@ components, such as the bootloader (e.g. [U-Boot][2]) or kernels (e.g.
 # Resources
 
 - [[File System Reference|File-System-Reference]]: understand how to use the library and what `mktcb` does with the file system.
-- Configuration Reference
+- [[Configuration Reference|Configuration-Reference]]: learn what to write in configuration files.
 
 
 [1]: https://en.wikipedia.org/wiki/Trusted_computing_base
