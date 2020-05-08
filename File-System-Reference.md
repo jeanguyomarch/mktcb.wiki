@@ -43,7 +43,7 @@ Please note that the initial Linux release is **not** `5.4.0`, but `5.4`.
 ## LIBRARY/targets
 
 This directory must contain [TOML][3] files that describe the configuration of the TCB to be built for "something". This "something" is called a *target*, that's just a textual identifier. Note that these files must end with the `.toml` extension.
-For more details on how to write these files, refer to the Configuration Reference (TODO :p)
+For more details on how to write these files, refer to the [[Configuration Reference|Configuration-Reference]].
 
 
 ## LIBRARY/toolchains
@@ -51,7 +51,7 @@ For more details on how to write these files, refer to the Configuration Referen
 `mktcb` performs cross-compilation. Target files state which toolchain should be used. This directory contain
 [TOML][3] files that describe how the toolchain must be retrieved and how it is expected to work.
 Note that these files must end with the `.toml` extension.
-For more details on how to write these files, refer to the Configuration Reference (TODO :p)
+For more details on how to write these files, refer to the [[Configuration Reference|Configuration-Reference]].
 
 [1]: https://www.denx.de/wiki/U-Boot
 [2]: https://www.kernel.org/
