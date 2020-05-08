@@ -14,6 +14,15 @@ toolchain = "my-toolchain"
 
 then the file `LIBRARY/toolchains/my-toolchain.toml` **must** exist.
 
+## `name`: string, required
+
+This value should be a textual description of the target, which may be displayed to a user.
+For example:
+
+```toml
+toolchain = "NanoPi-R1
+```
+
 ## `linux`: object, optional
 
 This is an object that contains one or several items. They are described after the following example.
